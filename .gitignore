@@ -1,0 +1,24 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Secrets & local runtime state (never commit personal data!)
+.env
+data/chroma_db/
+data/resume.md
+data/seen_jobs.json
+data/resume_skills_cache.json
+
+# OS / IDE artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

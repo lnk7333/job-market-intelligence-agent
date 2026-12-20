@@ -1,0 +1,70 @@
+# Target job-search profile for the Job-Market Intelligence Agent.
+# Edit this file to tune what roles the agent collects, keeps, and alerts on.
+
+sources:
+  - remotive
+  - remoteok
+  - arbeitnow
+
+# Fast rule-based filter run BEFORE calling Gemini (protects free API quota)
+pre_filter:
+  require_remote_hint: true
+  english_only: true
+  include_keywords:
+    - software
+    - engineer
+    - developer
+    - backend
+    - frontend
+    - fullstack
+    - full-stack
+    - devops
+    - cloud
+    - sre
+    - automation
+    - infrastructure
+    - python
+    - data
+    - ai
+    - ml
+    - machine learning
+    - llm
+    - intern
+    - internship
+    - graduate
+    - junior
+  exclude_title_keywords:
+    - senior
+    - sr.
+    - staff
+    - principal
+    - lead
+    - director
+    - manager
+    - head of
+    - vp
+    - chief
+    - architect
+
+# Strict eligibility rules applied AFTER Gemini extracts structured metadata
+eligibility:
+  require_remote: true
+  allow_visa_sponsored_non_remote: true
+  allowed_experience_levels:
+    - intern
+    - junior
+    - unknown
+  excluded_location_patterns:
+    - "us only"
+    - "usa only"
+    - "united states only"
+    - "uk only"
+    - "canada only"
+
+# Two-stage hybrid scoring weights and Discord alert limits (used in Milestone 2)
+matching:
+  semantic_weight: 0.65
+  skill_overlap_weight: 0.35
+  min_semantic_score: 0.50
+  min_hybrid_score: 0.50
+  top_n_alerts: 5

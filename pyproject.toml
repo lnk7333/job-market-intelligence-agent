@@ -1,0 +1,14 @@
+[project]
+name = "job-market-intelligence-agent"
+version = "0.1.0"
+description = "Autonomous AI agent that ingests remote tech jobs, extracts structured metadata with Gemini, ranks matches via ChromaDB hybrid search, and sends skill-gap alerts to Discord."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-v"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

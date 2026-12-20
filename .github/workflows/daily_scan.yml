@@ -1,0 +1,107 @@
+name: Daily Job-Market Intelligence Scan
+
+on:
+  schedule:
+    # Runs daily at 01:00 UTC (08:00 WIB / UTC+7)
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Preview matches in logs without sending Discord webhooks"
+        required: false
+        default: false
+        type: boolean
+      limit:
+        description: "Max new unseen jobs to extract with Gemini"
+        required: false
+        default: "25"
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  scan-jobs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+          cache-dependency-path: "requirements.txt"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Restore ChromaDB & resume skill cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            data/chroma_db
+            data/resume_skills_cache.json
+          key: chroma-state-${{ github.run_id }}
+          restore-keys: |
+            chroma-state-
+
+      - name: Restore seen_jobs.json from orphan state branch
+        run: |
+          set -euo pipefail
+          mkdir -p data
+          if git ls-remote --exit-code --heads origin state >/dev/null 2>&1; then
+            git fetch origin state --depth=1
+            git show origin/state:seen_jobs.json > data/seen_jobs.json || true
+            echo "Restored data/seen_jobs.json from state branch."
+          else
+            echo "No remote 'state' branch yet; starting with a fresh ledger."
+          fi
+
+      - name: Run Autonomous Job-Market Intelligence Agent
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          RESUME_CONTENT: ${{ secrets.RESUME_CONTENT }}
+          DRY_RUN: ${{ inputs.dry_run || false }}
+          EXTRACT_LIMIT: ${{ inputs.limit || '25' }}
+        run: |
+          set -euo pipefail
+          FLAGS="--limit ${EXTRACT_LIMIT}"
+          if [ "${DRY_RUN}" = "true" ]; then
+            FLAGS="${FLAGS} --dry-run"
+          fi
+          if [ -z "${RESUME_CONTENT}" ]; then
+            echo "RESUME_CONTENT secret not set; falling back to --demo resume."
+            FLAGS="${FLAGS} --demo"
+          fi
+          python -m src.main ${FLAGS}
+
+      - name: Persist seen_jobs.json to orphan state branch
+        if: always() && hashFiles('data/seen_jobs.json') != ''
+        run: |
+          set -euo pipefail
+          WORKTREE="/tmp/state-branch"
+          rm -rf "${WORKTREE}"
+
+          if git ls-remote --exit-code --heads origin state >/dev/null 2>&1; then
+            git fetch origin state --depth=1
+            git worktree add -B state "${WORKTREE}" origin/state
+          else
+            git worktree add --orphan -b state "${WORKTREE}"
+          fi
+
+          cp data/seen_jobs.json "${WORKTREE}/seen_jobs.json"
+          cd "${WORKTREE}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if [ -n "$(git status --porcelain seen_jobs.json)" ]; then
+            git add seen_jobs.json
+            git commit -m "chore(state): update seen_jobs.json ledger [skip ci]"
+            git push origin state
+            echo "Updated orphan 'state' branch cleanly (main branch untouched)."
+          else
+            echo "No changes in seen_jobs.json; nothing to commit."
+          fi
