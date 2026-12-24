@@ -1,7 +1,23 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T06:55:48.633184+00:00",
+  "updated_at": "2026-12-24T07:07:17.701251+00:00",
   "jobs": {
+    "arbeitnow:remote-ai-translation-quality-reviewer-french-italian-independent-contractor-germany-351736": {
+      "job_id": "arbeitnow:remote-ai-translation-quality-reviewer-french-italian-independent-contractor-germany-351736",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/cloudfactory/remote-ai-translation-quality-reviewer-french-italian-independent-contractor-germany-351736",
+      "first_seen": "2026-12-24T07:07:15.377591+00:00",
+      "last_seen": "2026-12-24T07:07:15.377591+00:00",
+      "alerted_at": null
+    },
+    "arbeitnow:remote-full-stack-developer-java-react-357658": {
+      "job_id": "arbeitnow:remote-full-stack-developer-java-react-357658",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-full-stack-developer-java-react-357658",
+      "first_seen": "2026-12-24T07:07:15.377587+00:00",
+      "last_seen": "2026-12-24T07:07:15.377587+00:00",
+      "alerted_at": null
+    },
     "arbeitnow:remote-full-stack-engineer-backend-leaning-payments-engineering-13615": {
       "job_id": "arbeitnow:remote-full-stack-engineer-backend-leaning-payments-engineering-13615",
       "source": "arbeitnow",
@@ -24,6 +40,14 @@
       "url": "https://www.arbeitnow.com/jobs/companies/lovable/remote-technical-support-engineer-apac-79152",
       "first_seen": "2026-12-23T06:55:47.781001+00:00",
       "last_seen": "2026-12-23T06:55:47.781001+00:00",
+      "alerted_at": null
+    },
+    "arbeitnow:remote-test-automation-engineer-with-devops-skills-germany-91275": {
+      "job_id": "arbeitnow:remote-test-automation-engineer-with-devops-skills-germany-91275",
+      "source": "arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/fioneer/remote-test-automation-engineer-with-devops-skills-germany-91275",
+      "first_seen": "2026-12-24T07:07:15.377578+00:00",
+      "last_seen": "2026-12-24T07:07:15.377578+00:00",
       "alerted_at": null
     },
     "remoteok:1139034": {
@@ -103,7 +127,7 @@
       "source": "remoteok",
       "url": "https://remoteOK.com/remote-jobs/remote-pre-sales-legal-engineer-gllf-thomson-reuters-1139284",
       "first_seen": "2026-12-20T17:18:03.876224+00:00",
-      "last_seen": "2026-12-23T06:55:37.735818+00:00",
+      "last_seen": "2026-12-24T07:06:57.112873+00:00",
       "alerted_at": null
     },
     "remoteok:1139298": {
@@ -111,7 +135,7 @@
       "source": "remoteok",
       "url": "https://remoteOK.com/remote-jobs/remote-backend-engineer-iii-user-safety-reddit-1139298",
       "first_seen": "2026-12-21T06:57:51.695197+00:00",
-      "last_seen": "2026-12-23T06:55:37.735815+00:00",
+      "last_seen": "2026-12-24T07:06:57.112870+00:00",
       "alerted_at": null
     },
     "remoteok:1139350": {
@@ -119,7 +143,7 @@
       "source": "remoteok",
       "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-ii-infrastructure-team-remote-crowdstrike-1139350",
       "first_seen": "2026-12-22T07:21:28.279155+00:00",
-      "last_seen": "2026-12-23T06:55:37.735812+00:00",
+      "last_seen": "2026-12-24T07:06:57.112867+00:00",
       "alerted_at": null
     },
     "remoteok:1139369": {
@@ -127,7 +151,7 @@
       "source": "remoteok",
       "url": "https://remoteOK.com/remote-jobs/remote-frontend-engineer-airalo-1139369",
       "first_seen": "2026-12-23T06:55:47.780993+00:00",
-      "last_seen": "2026-12-23T06:55:47.780993+00:00",
+      "last_seen": "2026-12-24T07:06:57.112862+00:00",
       "alerted_at": null
     },
     "remoteok:1139378": {
@@ -135,7 +159,7 @@
       "source": "remoteok",
       "url": "https://remoteOK.com/remote-jobs/remote-quality-engineer-ii-alltrails-1139378",
       "first_seen": "2026-12-23T06:55:47.780991+00:00",
-      "last_seen": "2026-12-23T06:55:47.780991+00:00",
+      "last_seen": "2026-12-24T07:06:57.112857+00:00",
       "alerted_at": null
     },
     "remoteok:1139380": {
@@ -143,7 +167,7 @@
       "source": "remoteok",
       "url": "https://remoteOK.com/remote-jobs/remote-pega-developer-remote-opportunity-mind-computing-1139380",
       "first_seen": "2026-12-23T06:55:47.780988+00:00",
-      "last_seen": "2026-12-23T06:55:47.780988+00:00",
+      "last_seen": "2026-12-24T07:06:57.112853+00:00",
       "alerted_at": null
     },
     "remoteok:1139381": {
@@ -151,7 +175,7 @@
       "source": "remoteok",
       "url": "https://remoteOK.com/remote-jobs/remote-aws-developer-remote-opportunity-mind-computing-1139381",
       "first_seen": "2026-12-23T06:55:47.780984+00:00",
-      "last_seen": "2026-12-23T06:55:47.780984+00:00",
+      "last_seen": "2026-12-24T07:06:57.112849+00:00",
       "alerted_at": null
     },
     "remoteok:1139382": {
@@ -159,7 +183,55 @@
       "source": "remoteok",
       "url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-remote-opportunity-mind-computing-1139382",
       "first_seen": "2026-12-23T06:55:47.780966+00:00",
-      "last_seen": "2026-12-23T06:55:47.780966+00:00",
+      "last_seen": "2026-12-24T07:06:57.112845+00:00",
+      "alerted_at": null
+    },
+    "remoteok:1139429": {
+      "job_id": "remoteok:1139429",
+      "source": "remoteok",
+      "url": "https://remoteOK.com/remote-jobs/remote-gcp-cloud-administrator-rackspace-1139429",
+      "first_seen": "2026-12-24T07:07:15.377573+00:00",
+      "last_seen": "2026-12-24T07:07:15.377573+00:00",
+      "alerted_at": null
+    },
+    "remoteok:1139430": {
+      "job_id": "remoteok:1139430",
+      "source": "remoteok",
+      "url": "https://remoteOK.com/remote-jobs/remote-monitoring-engineer-unisys-1139430",
+      "first_seen": "2026-12-24T07:07:15.377559+00:00",
+      "last_seen": "2026-12-24T07:07:15.377559+00:00",
+      "alerted_at": null
+    },
+    "remoteok:1139431": {
+      "job_id": "remoteok:1139431",
+      "source": "remoteok",
+      "url": "https://remoteOK.com/remote-jobs/remote-audit-accounting-ai-solutions-specialist-thomson-reuters-1139431",
+      "first_seen": "2026-12-24T07:07:15.377555+00:00",
+      "last_seen": "2026-12-24T07:07:15.377555+00:00",
+      "alerted_at": null
+    },
+    "remoteok:1139438": {
+      "job_id": "remoteok:1139438",
+      "source": "remoteok",
+      "url": "https://remoteOK.com/remote-jobs/remote-solutions-engineer-management-india-bangalore-remote-broadcom-1139438",
+      "first_seen": "2026-12-24T07:07:15.377551+00:00",
+      "last_seen": "2026-12-24T07:07:15.377551+00:00",
+      "alerted_at": null
+    },
+    "remoteok:1139453": {
+      "job_id": "remoteok:1139453",
+      "source": "remoteok",
+      "url": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453",
+      "first_seen": "2026-12-24T07:07:15.377546+00:00",
+      "last_seen": "2026-12-24T07:07:17.701159+00:00",
+      "alerted_at": "2026-12-24T07:07:17.701140+00:00"
+    },
+    "remoteok:1139457": {
+      "job_id": "remoteok:1139457",
+      "source": "remoteok",
+      "url": "https://remoteOK.com/remote-jobs/remote-system-software-integration-and-ci-engineer-nvidia-1139457",
+      "first_seen": "2026-12-24T07:07:15.377525+00:00",
+      "last_seen": "2026-12-24T07:07:15.377525+00:00",
       "alerted_at": null
     },
     "remotive:2091045": {
@@ -167,7 +239,7 @@
       "source": "remotive",
       "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
       "first_seen": "2026-12-20T17:18:03.876195+00:00",
-      "last_seen": "2026-12-23T06:55:37.735771+00:00",
+      "last_seen": "2026-12-24T07:06:57.112794+00:00",
       "alerted_at": null
     },
     "remotive:2091165": {
@@ -175,7 +247,7 @@
       "source": "remotive",
       "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
       "first_seen": "2026-12-20T17:18:03.876214+00:00",
-      "last_seen": "2026-12-23T06:55:37.735803+00:00",
+      "last_seen": "2026-12-24T07:06:57.112832+00:00",
       "alerted_at": null
     },
     "remotive:2091179": {
@@ -183,7 +255,7 @@
       "source": "remotive",
       "url": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179",
       "first_seen": "2026-12-20T17:18:03.876219+00:00",
-      "last_seen": "2026-12-23T06:55:37.735806+00:00",
+      "last_seen": "2026-12-24T07:06:57.112838+00:00",
       "alerted_at": null
     }
   }
