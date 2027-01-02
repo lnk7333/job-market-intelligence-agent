@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T07:54:36.491062+00:00",
+  "updated_at": "2027-01-02T07:34:29.180834+00:00",
   "jobs": {
     "arbeitnow:remote-ai-process-forward-deployed-engineer-62163": {
       "job_id": "arbeitnow:remote-ai-process-forward-deployed-engineer-62163",
@@ -319,7 +319,7 @@
       "source": "remoteok",
       "url": "https://remoteOK.com/remote-jobs/remote-system-software-integration-and-ci-engineer-nvidia-1139457",
       "first_seen": "2026-12-24T07:07:15.377525+00:00",
-      "last_seen": "2027-01-01T07:54:35.023179+00:00",
+      "last_seen": "2027-01-02T07:34:27.445375+00:00",
       "alerted_at": null
     },
     "remoteok:1139497": {
@@ -327,7 +327,7 @@
       "source": "remoteok",
       "url": "https://remoteOK.com/remote-jobs/remote-resident-network-engineer-vultr-1139497",
       "first_seen": "2026-12-25T07:29:06.436484+00:00",
-      "last_seen": "2027-01-01T07:54:35.023176+00:00",
+      "last_seen": "2027-01-02T07:34:27.445372+00:00",
       "alerted_at": null
     },
     "remoteok:1139499": {
@@ -335,7 +335,7 @@
       "source": "remoteok",
       "url": "https://remoteOK.com/remote-jobs/remote-outdoor-data-operations-contractor-alltrails-1139499",
       "first_seen": "2026-12-25T07:29:06.436480+00:00",
-      "last_seen": "2027-01-01T07:54:35.023173+00:00",
+      "last_seen": "2027-01-02T07:34:27.445369+00:00",
       "alerted_at": null
     },
     "remoteok:1139500": {
@@ -343,7 +343,7 @@
       "source": "remoteok",
       "url": "https://remoteOK.com/remote-jobs/remote-customer-reliability-engineer-vultr-1139500",
       "first_seen": "2026-12-25T07:29:06.436460+00:00",
-      "last_seen": "2027-01-01T07:54:35.023169+00:00",
+      "last_seen": "2027-01-02T07:34:27.445366+00:00",
       "alerted_at": null
     },
     "remoteok:1139508": {
@@ -351,7 +351,7 @@
       "source": "remoteok",
       "url": "https://remoteOK.com/remote-jobs/remote-ai-ml-engineer-solvative-1139508",
       "first_seen": "2026-12-26T07:00:54.739657+00:00",
-      "last_seen": "2027-01-01T07:54:35.023164+00:00",
+      "last_seen": "2027-01-02T07:34:27.445361+00:00",
       "alerted_at": null
     },
     "remoteok:1139530": {
@@ -359,7 +359,7 @@
       "source": "remoteok",
       "url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
       "first_seen": "2026-12-27T06:54:01.030018+00:00",
-      "last_seen": "2027-01-01T07:54:35.023160+00:00",
+      "last_seen": "2027-01-02T07:34:27.445356+00:00",
       "alerted_at": null
     },
     "remoteok:1139534": {
@@ -367,7 +367,7 @@
       "source": "remoteok",
       "url": "https://remoteOK.com/remote-jobs/remote-professional-services-technical-operations-engineer-agentic-ai-remote-crowdstrike-1139534",
       "first_seen": "2026-12-27T06:54:01.029999+00:00",
-      "last_seen": "2027-01-01T07:54:35.023156+00:00",
+      "last_seen": "2027-01-02T07:34:27.445352+00:00",
       "alerted_at": null
     },
     "remoteok:1139558": {
@@ -375,7 +375,7 @@
       "source": "remoteok",
       "url": "https://remoteOK.com/remote-jobs/remote-cloud-services-software-engineer-nvidia-1139558",
       "first_seen": "2026-12-30T07:40:59.244491+00:00",
-      "last_seen": "2027-01-01T07:54:35.023154+00:00",
+      "last_seen": "2027-01-02T07:34:27.445348+00:00",
       "alerted_at": null
     },
     "remoteok:1139573": {
@@ -383,7 +383,7 @@
       "source": "remoteok",
       "url": "https://remoteOK.com/remote-jobs/remote-system-software-engineer-nvidia-1139573",
       "first_seen": "2026-12-31T07:45:08.189948+00:00",
-      "last_seen": "2027-01-01T07:54:35.023150+00:00",
+      "last_seen": "2027-01-02T07:34:27.445344+00:00",
       "alerted_at": null
     },
     "remoteok:1139578": {
@@ -391,7 +391,7 @@
       "source": "remoteok",
       "url": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
       "first_seen": "2026-12-31T07:45:08.189931+00:00",
-      "last_seen": "2027-01-01T07:54:35.023146+00:00",
+      "last_seen": "2027-01-02T07:34:27.445340+00:00",
       "alerted_at": null
     },
     "remoteok:1139601": {
@@ -399,7 +399,15 @@
       "source": "remoteok",
       "url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-us-remote-motorola-solutions-1139601",
       "first_seen": "2027-01-01T07:54:35.891921+00:00",
-      "last_seen": "2027-01-01T07:54:35.891921+00:00",
+      "last_seen": "2027-01-02T07:34:27.445334+00:00",
+      "alerted_at": null
+    },
+    "remoteok:1139622": {
+      "job_id": "remoteok:1139622",
+      "source": "remoteok",
+      "url": "https://remoteOK.com/remote-jobs/remote-cybersecurity-ai-product-engineer-software-enterprise-products-nvidia-1139622",
+      "first_seen": "2027-01-02T07:34:28.583949+00:00",
+      "last_seen": "2027-01-02T07:34:28.583949+00:00",
       "alerted_at": null
     },
     "remotive:2091045": {
@@ -407,7 +415,7 @@
       "source": "remotive",
       "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
       "first_seen": "2026-12-20T17:18:03.876195+00:00",
-      "last_seen": "2027-01-01T07:54:35.023114+00:00",
+      "last_seen": "2027-01-02T07:34:27.445280+00:00",
       "alerted_at": null
     },
     "remotive:2091165": {
